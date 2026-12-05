@@ -31,9 +31,8 @@ def ambil_repo(username):
     except requests.RequestException:
         return None
 
-
+# Menampilkan data profil pengguna
 def tampilkan_profil(data):
-    """Menampilkan informasi profil GitHub."""
     print("\n" + "=" * 45)
     print("             GITHUB PROFILE")
     print("=" * 45)
