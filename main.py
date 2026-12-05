@@ -45,6 +45,7 @@ def tampilkan_profil(data):
     print("=" * 45)
 
 
+# Menampilkan daftar repository publik milik pengguna
 def tampilkan_repo(data_repo):
     """Menampilkan maksimal lima repository pertama."""
     print("\n5 REPOSITORY PERTAMA")
